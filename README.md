@@ -30,8 +30,9 @@ Started as a .NET web game engineer, then moved into planning and management aro
 ## 🚀 Personal projects
 
 - **BOATZ** — boat reservation system (Nuxt.js / Firebase)
-- **ShishaDB** — structured database of 1,000+ shisha flavor records and the whole of shisha bars in Japan
+- **ShishaDB** — structured database of 1,000+ shisha flavor records and the whole of shisha bars in Japan (Supabase / React / Next.js)
 - **Posily** — UGC review platform (Supabase / React / Vercel)
+- **Corporate websites** - Affordable, high-quality, and fast delivery. Website creation, maintenance, and occasional IT consulting for small and medium-sized enterprises in Japan (Claude / codex / Cloudflare / Astro / others)
 
 All built through AI-assisted development, from spec to deployment.
 
